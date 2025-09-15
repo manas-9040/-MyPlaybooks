@@ -1,0 +1,12 @@
+---
+- name: This playbook is to create a user
+  hosts: all
+  become: true
+  tasks:
+  - name: creating a user mahesh
+    user: name=mahesh
+
+  - name: creating a user sai
+    user:
+      name: sai
+ 
